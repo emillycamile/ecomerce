@@ -2,48 +2,67 @@
 const products = [
     {
         id: 1,
-        name: "Cadeira de Escritório Minimalista",
+        name: "hamburger",
         price: 599.99,
-        image: "image/cadeira de escritorio minimalista.avif"
+        image: "image/hamburger.jpg"
     },
     {
         id: 2,
-        name: "Mesa de Centro Moderna",
+        name: "kibe recheado",
         price: 349.99,
-        image: "image/mesa de centro moderno.avif"
+        image: "image/kibe recheado.jpg"
     },
     {
         id: 3,
-        name: "Luminária de Mesa Elegante",
+        name: "lasanhaa",
         price: 129.99,
-        image: "image/Luminária de mesa elegante.avif"
+        image: "image/lasanhaa.jpg"
     },
     {
         id: 4,
-        name: "Vaso Decorativo Cerâmica",
+        name: "pão de queijo",
         price: 79.99,
-        image: "image/Vaso decorativo cerâmica.avif"
+        image: "image/pão de queijo.jpg"
     },
     {
         id: 5,
-        name: "Conjunto de Canetas Premium",
+        name: "prato do dia",
         price: 45.99,
-        image:"image/Conjuntos de Canetas Premium.avif"
+        image:"image/prato do dia.jpg"
     },
     {
         id: 6,
-        name: "Caderno de Notas Capa Dura",
+        name: "doce de amendoim",
         price: 29.99,
-        image: "image/Caderno de Notas Capa dura.avif"
+        image: "image/doce de amendoim.jpg"
     },
     {
 
         id: 7,
-        name: "Sofá vintage",
+        name: "açai",
         price: 799.99,
-        image: "image/sofá vintage.avif"
-    }
+        image: "image/açai.jpg"
+    },
+    {
+        id: 8,
+        name: "bolo de cenoura com cobertura",
+        price: 799.99,
+        image: "image/bolo de cenoura com cobertura.jpg"
+},
+{
+    id: 9,
+        name: "brigadeiro",
+        price: 799.99,
+        image: "image/brigadeiro.jpg"
+},
+{
+    id: 10,
+        name: "trufas",
+        price: 799.99,
+        image: "image/trufas.jpg"
+}
 ];
+        
 
 // Estado do carrinho
 let cart = [];
