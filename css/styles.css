@@ -32,9 +32,10 @@ tr,td{
     text-align: left;
     padding: 8px;
 }
-:nth-last-child(even){
-
+tr:nth-last-child(even){
+    background-color: #29b9b2;
 }
+    
         .header-container {
             display: flex;
             justify-content: space-between;
@@ -95,7 +96,7 @@ tr,td{
 
         /* Banner principal */
         .hero {
-            background-color: #3498db;
+            background-color: #8131a1;
             color: white;
             padding: 4rem 2rem;
             text-align: center;
@@ -115,7 +116,7 @@ tr,td{
         .btn {
             display: inline-block;
             background-color: #fff;
-            color: #3498db;
+            color: #250d2b;
             padding: 0.8rem 1.5rem;
             border-radius: 4px;
             text-decoration: none;
@@ -180,14 +181,14 @@ tr,td{
         .product-price {
             font-size: 1.3rem;
             font-weight: 700;
-            color: #3498db;
+            color: #47288d;
             margin-bottom: 1rem;
         }
 
         .add-to-cart {
             width: 100%;
             padding: 0.7rem;
-            background-color: #3498db;
+            background-color: #3f2c61;
             color: white;
             border: none;
             border-radius: 4px;
@@ -265,7 +266,7 @@ tr,td{
         }
 
         .cart-item-price {
-            color: #3498db;
+            color: #7434db;
             font-weight: 600;
         }
 
