@@ -3,62 +3,62 @@ const products = [
     {
         id: 1,
         name: "hamburger",
-        price: 599.99,
+        price: 39.99,
         image: "image/hamburger.jpg"
     },
     {
         id: 2,
         name: "kibe recheado",
-        price: 349.99,
+        price: 3.99,
         image: "image/kibe recheado.jpg"
     },
     {
         id: 3,
         name: "lasanhaa",
-        price: 129.99,
+        price: 29.99,
         image: "image/lasanhaa.jpg"
     },
     {
         id: 4,
         name: "pão de queijo",
-        price: 79.99,
+        price: 1.99,
         image: "image/pão de queijo.jpg"
     },
     {
         id: 5,
         name: "prato do dia",
-        price: 45.99,
+        price: 25.99,
         image:"image/prato do dia.jpg"
     },
     {
         id: 6,
         name: "doce de amendoim",
-        price: 29.99,
+        price: 9.99,
         image: "image/doce de amendoim.jpg"
     },
     {
 
         id: 7,
-        name: "açai",
-        price: 799.99,
+        name: "açai 700ml",
+        price: 29.99,
         image: "image/açai.jpg"
     },
     {
         id: 8,
         name: "bolo de cenoura com cobertura",
-        price: 799.99,
+        price: 29.99,
         image: "image/bolo de cenoura com cobertura.jpg"
 },
 {
     id: 9,
         name: "brigadeiro",
-        price: 799.99,
+        price: .99,
         image: "image/brigadeiro.jpg"
 },
 {
     id: 10,
         name: "trufas",
-        price: 799.99,
+        price: 9.99,
         image: "image/trufas.jpg"
 }
 ];
